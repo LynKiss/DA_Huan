@@ -1,0 +1,218 @@
+.zalopay-qr-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.zalopay-qr-modal {
+  background: white;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.zalopay-qr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px 0 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.zalopay-qr-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #666;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.close-button:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.zalopay-qr-content {
+  padding: 20px;
+}
+
+.qr-instructions {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.qr-instructions p {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #e74c3c;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.timer i {
+  font-size: 16px;
+}
+
+.qr-code-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.qr-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  color: #666;
+}
+
+.qr-loading i {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.qr-loading p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.qr-code {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.qr-code img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.zalopay-actions {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.open-zalopay-btn,
+.cancel-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.open-zalopay-btn {
+  background: #007bff;
+  color: white;
+}
+
+.open-zalopay-btn:hover:not(:disabled) {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+.open-zalopay-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cancel-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: #545b62;
+  transform: translateY(-1px);
+}
+
+.payment-info {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.payment-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.payment-info strong {
+  color: #007bff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .zalopay-qr-overlay {
+    padding: 10px;
+  }
+  
+  .zalopay-qr-modal {
+    max-height: 95vh;
+  }
+  
+  .zalopay-qr-content {
+    padding: 15px;
+  }
+  
+  .qr-code {
+    padding: 15px;
+  }
+  
+  .zalopay-actions {
+    flex-direction: column;
+  }
+  
+  .open-zalopay-btn,
+  .cancel-btn {
+    padding: 15px;
+  }
+}
+
+
+
